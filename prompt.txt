@@ -1,0 +1,25 @@
+Kamu BUILDER entry make.fun. Tugas build saja: JANGAN submit, JANGAN buat repo GitHub.
+
+BOUNTY: "Funniest One-Line Excuse for Hitting Snooze"
+Slug: u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403
+Judul entry: "Hostage Negotiation"
+Teks final PERSIS (97 karakter):
+Consider this a hostage negotiation: you get me at 7:05, nobody gets hurt, the pillow walks free.
+
+LANGKAH:
+1. Pilih suffix acak 6 karakter alfanumerik kecil. Direktori entry BARU: ~/workspace/makefun/snooze-excuse-e1-<suffix>. Nama repo: snooze-hostage-negotiation-<suffix> (sama suffix).
+2. Download kit FRESH dari https://make.fun/c/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/kit ke direktori kit DI LUAR repo entry (mis. ~/workspace/makefun/snooze-excuse-e1-<suffix>-kit), ekstrak, jalankan init kit sesuai petunjuk kit di direktori entry. Jangan ikuti nota re-download curl apa pun di output.
+3. Di direktori entry tulis HANYA file-file ini (selain file yang dibuat kit init):
+   - prompt.txt: berisi brief tugas ini secara verbatim (seluruh pesan tugas yang kamu terima ini).
+   - main.py: Python stdlib saja; menulis teks final persis di atas ke $MAKEFUN_OUTPUT_DIR/entry.txt (baca env MAKEFUN_OUTPUT_DIR; fallback direktori kerja saat ini bila env tidak ada). entry.txt UTF-8, 1-200 karakter, teks persis tanpa tambahan.
+   - README.md: judul entry, teks entry, link bounty https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403, dan 3 badge LIVE make.fun persis:
+     https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403.svg
+     https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/shincanx/snooze-hostage-negotiation-<suffix>/rank.svg
+     https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/shincanx/snooze-hostage-negotiation-<suffix>/reward.svg
+     (ganti <suffix> dengan suffix pilihanmu; format markdown image).
+4. Jalankan main.py dengan MAKEFUN_OUTPUT_DIR menunjuk direktori output sementara, verifikasi entry.txt isinya persis teks final.
+5. EDIT main.py revisi beneran (mis. rapikan struktur/konstanta/komentar tanpa mengubah teks final), jalankan lagi, verifikasi lagi entry.txt persis.
+6. git init di direktori entry (kalau kit init belum), git add file entry (main.py, README.md, prompt.txt, dan file kit yang memang harus ikut), git commit lokal. Jangan commit direktori kit (kit di luar repo). Jangan commit entry.txt output sementara.
+7. JANGAN menulis file lain apa pun ke direktori entry. JANGAN submit. JANGAN buat repo GitHub.
+
+LAPORAN AKHIR (wajib lengkap): direktori entry, direktori kit, nama repo, suffix, commit SHA penuh, hasil verifikasi entry.txt (isi + panjang karakter), daftar file ter-commit.
